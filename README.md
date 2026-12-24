@@ -41,12 +41,6 @@ For further in-depth information reference this [Doc](https://example..com)
 
 
 
-## Agent setup
-
-See [AGENTS.md](AGENTS.md) to install the shared Coding Best Practices plugin.
-When renaming the project, keep the marketplace name in `.agents/plugins/marketplace.json`
-consistent with the plugin identifiers in `.codex/config.toml` and `AGENTS.md`.
-
 <!-- BEGINNING OF PRE-COMMIT-TERRAFORM DOCS HOOK -->
 ## Requirements
 
